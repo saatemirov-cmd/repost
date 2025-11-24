@@ -53,7 +53,7 @@ function Footer() {
         </div>
       </div>
       <a className="pizz66" href="https://wa.me/996708546403"><h1 className="hov1">+996 708 546 403 Shaatemiorv Alihan</h1></a>
-      <a className="pizz66" href="https://wa.me/996708546403"><h1 className="hov2">+996 225 325 666 Bayans</h1></a>
+      <a className="pizz66" href="https://wa.me/996708546403"><h1 className="hov2">+996 225 325 666 Sheraliev Bayans</h1></a>
     </div>
   );
 }

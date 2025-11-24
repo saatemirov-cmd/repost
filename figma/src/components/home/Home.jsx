@@ -66,7 +66,6 @@
 import React, { useState } from "react";
 import {motion} from "framer-motion"
 import "./home.css";
-import myVideo from "../../assets/Korean Western Restaurant.mp4";
 import chagy from "../../assets/lightning 2.png";
 import foto1 from '../../assets/vector 2.png'
 import foto2 from '../../assets/vector 1.png'
@@ -119,8 +118,7 @@ function Home() {
 
       <p className="cooking fade-in">Coocking proces:</p>
 
-      <video className="video1 fade-in" src={myVideo} width="250px" controls></video> <br />
-      <button className="pro-btn fade-in" onClick={downloadVideo}>Download</button>
+
 
       <div className="dis">
         <button
