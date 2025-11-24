@@ -1,0 +1,58 @@
+.section5{
+    background-color: #1E0D00;
+    max-width: 1300px;
+    margin: auto;
+    height: 720px;
+}
+
+.htext{
+    padding-left: 100px;
+    padding-top: 200px;
+    color: white;
+    font-size: 40px;
+}
+
+.graph{
+    padding-left: 100px;
+    padding-top: 20px;
+    color: #a3a3a3;
+    font-size: 13px;
+    line-height: 22px;
+}
+
+.all-img{
+    width: 350px;
+    margin-left: 100px;
+    margin-top: 10px;
+}
+
+.dis-flex{
+    position: relative;
+}
+
+.logo1{
+    position: absolute;
+    top: -185px;
+    left: 530px;
+}
+
+.logo2{
+    position: absolute;
+    top: -500px;
+    right: 60px;
+    width: 550px;
+}
+
+.logo3{
+    position: absolute;
+    top: -150px;
+    right: 430px;
+    width: 220px;
+}
+
+.logo4{
+    position: absolute;
+    top: -565px;
+    right: 20px;
+    width: 220px;
+}

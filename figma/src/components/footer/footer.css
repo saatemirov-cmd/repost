@@ -1,0 +1,113 @@
+.ground{
+    background-color: #170A00;
+    margin: auto;
+    max-width: 1300px;
+    height: 365px;
+}
+
+.position{
+    display: flex;
+
+}
+
+.last{
+    font-weight: 600;
+}
+
+.last:hover{
+    color: white;
+}
+
+.hello{
+    color: #FFA228;
+    padding-left: 100px;
+    font-size: 25px;
+    padding-top: 50px;
+}
+
+.ulka{
+    padding-left: 80px;
+    padding-top: 50px;
+}
+
+.ulka li{
+    list-style: none;
+}
+
+.ulka a{
+    text-decoration: none;
+    color: #515151;
+    font-size: 15px;
+    line-height: 35px;
+}
+
+.ulka2{
+    padding-left: 80px;
+    padding-top: 50px;
+}
+
+.ulka2 li{
+    list-style: none;
+}
+
+.ulka2 a{
+    text-decoration: none;
+    color: #515151;
+    font-size: 15px;
+    line-height: 35px;
+}
+
+.ulka3{
+    padding-left: 80px;
+    padding-top: 50px;
+}
+
+.ulka3 li{
+    list-style: none;
+    color: #515151;
+    line-height: 30px;
+}
+
+.ulka3 a{
+    text-decoration: none;
+    color: #515151;
+    font-size: 15px;
+    line-height: 35px;
+}
+
+.ulka4{
+    padding-left: 80px;
+    padding-top: 50px;
+}
+
+.ulka4 li{
+    list-style: none;
+    color: #515151;
+}
+
+.pizz66{
+    text-decoration: none;
+}
+
+.ulka4 a{
+    text-decoration: none;
+    color: #515151;
+    font-size: 15px;
+    line-height: 35px;
+}
+
+.footer{
+    margin-top: 280px;
+    margin-left: 10px;
+}
+
+.footer img{
+    width: 30px;
+    margin-left: 20px;
+}
+
+.hov1{
+    color: #FFA228;
+    padding-left: 100px;
+    font-size: 20px;
+}

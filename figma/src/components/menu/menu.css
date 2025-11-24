@@ -1,0 +1,344 @@
+.s21{
+    max-width: 1272px;
+    margin: auto;
+    background-color: #1E0C00;
+    width: 100%;
+    position: relative;
+    height: 100%;
+    /* z-index: 1; */
+    /* margin-top: 130px; */
+}
+.imgmenu{
+    position: absolute;
+    top: 150px;  
+    width: 350px;
+    left: 15px;
+    z-index: -1;
+}
+.imgmenu2{
+    position: absolute;
+    width: 350px;
+    top: 610px;
+    left: 850px;
+    z-index: -1;
+}
+.s2{
+    z-index: 1;
+    width: 350px;
+}
+.s2 h1 {
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    font-size: 55px;
+    padding-left: 635px;
+}
+
+.s2 ul {
+    display: flex;
+    margin-left: 87px;
+    margin-top: 30px;
+}
+
+.s2 ul li {
+    list-style: none;
+}
+
+.s2 ul li button {
+    margin-left: 25px;
+    width: 190px;
+    height: 50px;
+    border-radius: 50px;
+    border: none;
+    outline: none;
+    background-color: #210A01;
+    box-shadow: 0 6px 15px #FF6B000f;
+    color: #FFFFFF;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.s2 ul li button.active {
+    background: linear-gradient(90deg, #FFA229 0%, #FF5924 100%);
+    color: #FFFFFF;
+}
+
+.s22 {
+    display: grid;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    grid-template-columns: repeat(auto-fit, minmax(20px, 1fr)); 
+     /* Расстояние между карточками по Figma */
+    padding: 50px 0; /* Отступы сверху/снизу для сетки */
+    justify-items: center; /* Центрируем карточки в ячейках сетки */
+}
+
+/* Сама карточка продукта */
+.card {
+    background-color: #210A01; /* Фон карточек по Figma */
+    border-radius: 12px; /* Скругление углов карточки */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); /* Тень */
+    margin-top: 40px;
+    text-align: center;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Центрирование по горизонтали */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 250px; /* Карточка занимает всю доступную ширину в своей ячейке */
+    font-family: 'Montserrat', sans-serif;
+    color: #FFFFFF;
+    height: 410px;
+    box-sizing: border-box; /* Важно для padding */
+    justify-content: space-between; /* Распределяет элементы по высоте */
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* Изображение продукта */
+.card img {
+    width: 150px; /* Размер изображения по Figma */
+    height: 150px;
+    top: -65px;
+    position: absolute;
+    /* object-fit: cover; */
+    border-radius: 50%; /* Круглое изображение */
+    margin-bottom: 20px;
+    /* box-shadow: 0 6px 15px #FF8A002E;/ */
+}
+
+/* Название продукта */
+.card h1 {
+    font-size: 20px;
+    color: #FFFFFF;
+    margin: 80px 0 8px;
+    font-weight: 100;
+}
+
+/* Рецепт/Описание */
+.card p {
+    font-size: 11px;
+    color: #C0C0C0; /* Более светлый серый для текста */
+    margin-top: 5px;
+    margin-left: 10px;
+    font-weight: 100;
+    padding-top: 30px;
+    line-height: 1.4;
+    flex-grow: 1; /* Позволяет тексту занимать всю доступную высоту */
+    text-align: left; /* Выравнивание по левому краю, как на скрине */
+    padding: 0 10px; /* Небольшой отступ по бокам для текста */
+    align-self: stretch; /* Растягиваем по ширине */
+}
+
+/* Стили для контейнера кнопок размеров */
+.sizes {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* Расстояние между кнопками размеров */
+    margin-bottom: 385px;    
+    background-color: #1E0C00; /* Фон для контейнера размеров */
+    border-radius: 20px;
+    padding: 6px;
+    width: calc(100% - 20px); /* Ширина с учетом padding карточки */
+    max-width: 250px; /* Ограничиваем ширину контейнера размеров */
+    box-sizing: border-box;
+}
+
+.sizes button {
+    background-color: transparent;
+    border: none;
+    color: #FFFFFF;
+    width: 40px;
+    height: 40px;
+    border: 2px solid #A3A3A3;
+    border-radius: 50%;
+    color: #A3A3A3;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+    font-weight: 500;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+
+/* Стиль для активной кнопки размера */
+.sizes button.active {
+    background: linear-gradient(90deg, #FF6B00 0%, #FF9100 100%);
+    color: white;
+    border: none;
+    background: linear-gradient(90deg, #FFA229 0%, #FF5924 100%);
+    font-weight: bold;
+}
+
+/* Кнопка "+ ingridients" */
+.ingredients {
+    background-color: transparent;
+    border: 2px solid #FF5924;
+    background-color: linear-gradient(45deg, #FFA229, #FF5924);
+    color: #FF6B00;
+    /* border: none; */
+    /* border: none; */
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    position: absolute;
+    font-weight: 600;
+    top: 230px; /* Отступ до блока цены/кол-ва */
+    transition: background-color 0.2s ease, color 0.2s ease;
+    width: calc(100% - 60px); /* Ширина, с учетом padding карточки */
+    max-width: 250px;
+    box-sizing: border-box;
+}
+
+.ingredients:hover {
+    /* transform: translateY(-2px); */
+    transition: all 0.2s ease;;
+    box-shadow: 0 6px 20px rgba(255, 89, 36, 0.3);
+}
+
+/* БЛОК: Для цены и количества на одной линии (ПОСЛЕ кнопки ingridients) */
+.price-block {
+    display: flex;
+    position: absolute;
+    left: 15px;
+    justify-content: space-around; /* Распределяем по краям */
+    align-items: center; /* Выравниваем по центру по вертикали */
+    width: calc(100% - 20px); /* Ширина с учетом padding карточки */
+    max-width: 250px;
+    top: 285px; /* Отступ до кнопки Order Now */
+    box-sizing: border-box;
+}
+
+/* Контейнер для цены и символа валюты */
+.price-info {
+    display: flex;
+    align-items: baseline; /* Выравнивание по базовой линии текста */
+    gap: 5px; /* Небольшой отступ между числом и символом */
+}
+
+/* Цена (число) */
+.product-price { /* Класс для h4 с ценой */
+    font-size: 24px;
+    font-weight: bold;
+    color: #FF6B00;
+    margin: 0;
+}
+
+/* Символ валюты */
+.som-symbol {
+    font-size: 16px; /* Меньший размер */
+    color: #FF6B00;
+    font-weight: 500;
+}
+
+/* Контролы количества */
+.quantity {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #1E0C00;
+    border-radius: 20px;
+    padding: 5px 10px;
+    flex-shrink: 0;
+}
+
+.quantity button {
+    background-color: #FF6B00;
+    border: none;
+    color: white;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: linear-gradient(90deg, #FFA229 0%, #FF5924 100%);
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.quantity button:hover {
+    background-color: #FF9100;
+}
+
+.quantity span {
+    color: #FFFFFF;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+/* Кнопка "Order Now" */
+.order-btn {
+    background: linear-gradient(90deg, #FFA229 0%, #FF5924 100%);
+    border: none;
+    color: #FFFFFF;
+    position: absolute;
+    padding: 12px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: box-shadow 0.3s ease, filter 0.3s ease;
+    width: calc(100% - 55px); /* Ширина, с учетом padding карточки */
+    max-width: 250px;
+    box-shadow: 0 4px 15px rgba(255, 145, 0, 0.4);
+    top: 340px; /* Прижимает кнопку Order Now к низу карточки */
+    box-sizing: border-box;
+}
+
+.order-btn:hover {
+    filter: brightness(1.1);
+    box-shadow: 0 6px 20px rgba(255, 145, 0, 0.6);
+}
+
+
+/* --- Медиа-запросы для адаптивности --- */
+@media (max-width: 1200px) {
+    .s22 {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+    .card {
+        min-height: 550px;
+    }
+}
+
+@media (max-width: 768px) {
+    .s22 {
+        grid-template-columns: 1fr;
+        padding: 20px 0;
+    }
+    .card {
+        max-width: 350px;
+        margin: 0 auto;
+        min-height: auto;
+    }
+    .card p {
+        text-align: center;
+        padding: 0 5px;
+    }
+    .sizes,
+    .price-block,
+    .ingredients,
+    .order-btn {
+        max-width: 100%;
+        width: 100%;
+    }
+    .price-block {
+        flex-direction: column; /* На мобильных можно разместить друг под другом */
+        gap: 10px;
+    }
+    .quantity {
+        width: 100%;
+        justify-content: space-between;
+        padding: 5px 20px;
+    }
+}
